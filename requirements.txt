@@ -1,0 +1,8 @@
+python-binance==1.0.19
+typer==0.12.5
+click==8.1.8
+rich==13.9.4
+pydantic==2.10.4
+python-dotenv==1.0.1
+aiohttp==3.11.10
+requests==2.32.3
